@@ -1,0 +1,72 @@
+@import 'tailwindcss';
+
+@font-face {
+  font-family: 'DM Sans';
+  src: url('/fonts/DM_Sans/DMSans-VariableFont_opsz\,wght.ttf')
+    format('truetype');
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'DM Sans';
+  src: url('/fonts/DM_Sans/DMSans-Italic-VariableFont_opsz\,wght.ttf')
+    format('truetype');
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  src: url('/fonts/Bricolage_Grotesque/BricolageGrotesque-VariableFont_opsz\,wdth\,wght.ttf')
+    format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --font-*: initial;
+  --font-dm-sans: 'DM Sans', 'sans-serif';
+  --font-bricolage-grotesque: 'Bricolage Grotesque', 'sans-serif';
+
+  --color-*: initial;
+  --color-neutral-900: hsl(243, 96%, 9%);
+  --color-neutral-800: hsl(243, 27%, 20%);
+  --color-neutral-700: hsl(243, 23%, 24%);
+  --color-neutral-600: hsl(243, 23%, 30%);
+  --color-neutral-300: hsl(240, 6%, 70%);
+  --color-neutral-200: hsl(250, 6%, 84%);
+  --color-neutral-0: hsl(0, 0%, 100%);
+  --color-orange-500: hsl(28, 100%, 52%);
+  --color-blue-500: hsl(233, 67%, 56%);
+  --color-blue-700: hsl(248, 70%, 36%);
+}
+
+.typography-1 {
+  @apply font-dm-sans italic font-semibold text-[96px] -tracking-[2px];
+}
+.typography-2 {
+  @apply font-bricolage-grotesque font-bold text-[52px] leading-[120%];
+}
+.typography-3 {
+  @apply font-dm-sans font-light text-[32px];
+}
+.typography-4 {
+  @apply font-dm-sans font-bold text-[28px];
+}
+.typography-5 {
+  @apply font-dm-sans font-semibold text-[20px];
+}
+.typography-5-medium {
+  @apply font-dm-sans font-medium text-[20px] leading-[120%];
+}
+.typography-6 {
+  @apply font-dm-sans font-medium text-[18px] leading-[120%];
+}
+.typography-7 {
+  @apply font-dm-sans font-medium text-[16px] leading-[120%];
+}
+.typography-8 {
+  @apply font-dm-sans font-medium text-[14px] leading-[120%];
+}
